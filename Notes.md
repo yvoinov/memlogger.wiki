@@ -11,5 +11,18 @@ You can use it as follows:
 ```sh
 # ./configure 'CXXFLAGS=-m64' --enable-static-libs
 ```
-
 then make and install.
+
+To make logger library also statically linked with libstdc++, do the follows:
+
+```
+cd src
+export CXXFLAGS=-m64
+ln -s `g++ $CXXFLAGS -print-file-name=libstdc++.a` libstdc++.a
+unset CXXFLAGS
+cd ..
+
+./configure 'CXXFLAGS=-m64' 'LDFLAGS=-static-libstdc++ -L.' --enable-static-libs
+```
+
+then make and install. Both - logger library and reporter - will be statically linked.
