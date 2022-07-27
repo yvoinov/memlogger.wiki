@@ -1,5 +1,3 @@
-# Runtime compatibility
-
 Memlogger now fully compatible with any allocator and/or preloaded library and can be used cometogether.
 
 To do that just add memlogger library into LD_PRELOAD list with required order:
