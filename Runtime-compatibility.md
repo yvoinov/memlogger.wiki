@@ -8,7 +8,7 @@ or similar.
 
 Thats all, now it will be preloaded first (example):
 
-```sh
+```
 # pldd `pgrep prstat`
 7849:   prstat
 /usr/local/lib/libmemlogger.so.2.0.7
