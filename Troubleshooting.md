@@ -1,7 +1,15 @@
-On some platforms/compilers (like CentOS 7, GCC 7 for example) possible occurs error
+* On some platforms/compilers (like CentOS 7, GCC 7 for example) possible occurs error
 
 ```
 symbol lookup error: ./libmemlogger.so: undefined symbol: pthread_create
 ```
 
 In such cases just add -pthread option to CXXFLAGS manually and rebuild library.
+
+* If you are testing a metlogger on Linux using userland utilities, you may notice that the final report is not displayed on the screen. This is due to the fact that most userland utilities in Linux, by default, [close output streams before on exit destructors fire](https://stackoverflow.com/questions/23850624/ld-preload-does-not-work-as-expected).
+
+To fix this, redirect saving the report to a file as shown below and repeat the test:
+
+```
+export MEMLOGGER_LOG_FILENAME=/tmp/memory.log
+```
