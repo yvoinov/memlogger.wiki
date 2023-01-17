@@ -2,7 +2,9 @@ To profile a service, you can use both interactive launch of the service in the 
 
 When profiling a service, it is recommended to save the profiler log to a file. In general, the solution for all operating systems is approximately the same - for the service, you need to define two environment variables MEMLOGGER_LOG_FILENAME and LD_PRELOAD, restart the service, let it work for some time, if necessary with a load, and stop the service/shutdown it, or send one of the termination signals to the service daemon SIGHUP/SIGTERM/SIGINT.
 
-Note: Signals can overlap with the service's own signals. It is recommended that you first try to correctly stop the service using OS methods.
+**Note**: Signals can overlap with the service's own signals. It is recommended that you first try to correctly stop the service using OS methods.
+
+**Note**: Make sure that the bitness of the profiler matches the bitness of the service. Please check that you are using the correct preload variable.
 
 ### Linux systemd
 For Linux systemd units, you can use best practice, as shown [here](https://serverfault.com/questions/413397/how-to-set-environment-variable-in-systemd-service).
