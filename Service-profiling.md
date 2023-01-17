@@ -19,5 +19,5 @@ svcadm restart serviceFMRI
 ```
 After running for some time and the service is finished or terminated, you can view the profiler report with the cat command:
 ```sh
-cat /tmp/memory.log
+# cat /tmp/memory.log
 ```
