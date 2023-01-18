@@ -11,6 +11,16 @@ When profiling a service, it is recommended to save the profiler log to a file. 
 ### Linux systemd
 For Linux systemd units, you can use best practice, as shown [here](https://serverfault.com/questions/413397/how-to-set-environment-variable-in-systemd-service).
 
+The config for the service might look like this:
+```sh
+[Unit]
+After=multi-user.target
+
+[Service]
+Environment="MEMLOGGER_LOG_FILENAME=/tmp/memory.log"
+Environment="LD_PRELOAD=/usr/local/lib/libmemlogger.so"
+```
+
 ### Solaris SMF
 On Solaris SMF you can use following commands to set FMRI environment (example):
 ```sh
