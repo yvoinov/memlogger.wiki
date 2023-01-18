@@ -2,6 +2,8 @@ To profile a service, you can use both interactive launch of the service in the 
 
 When profiling a service, it is recommended to save the profiler log to a file. In general, the solution for all operating systems is approximately the same - for the service, you need to define two environment variables MEMLOGGER_LOG_FILENAME and LD_PRELOAD, restart the service, let it work for some time, if necessary with a load, and stop the service/shutdown it, or send one of the termination signals to the service daemon SIGHUP/SIGTERM/SIGINT.
 
+**Note**: When MEMLOGGER_LOG_FILENAME specified, allocation report will flush on disk every TIMER_INTERVAL seconds. You can check report during service profiling.
+
 **Note**: Signals can overlap with the service's own signals. It is recommended that you first try to correctly stop the service using OS methods.
 
 **Note**: Make sure that the bitness of the profiler matches the bitness of the service. Please check that you are using the correct preload variable.
