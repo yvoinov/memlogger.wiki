@@ -20,6 +20,9 @@ After=multi-user.target
 Environment="MEMLOGGER_LOG_FILENAME=/tmp/memory.log"
 Environment="LD_PRELOAD=/usr/local/lib/libmemlogger.so"
 ```
+Running service will looks like that:
+
+![изображение](https://user-images.githubusercontent.com/15016616/213655433-cdffb064-2dc6-4296-ba07-3ac44727f860.png)
 
 ### Solaris SMF
 On Solaris SMF you can use following commands to set FMRI environment (example):
