@@ -1,4 +1,4 @@
-Please remember that using a logger can slow down the application being profiled.
+Note that using a logger can noticeably slow down the profiled application.
 
 > Also remember that counting allocations per second is implemented in its simplest form as the ratio of the number of calls to the allocation function divided by the difference between the timestamps of the first and last function calls. This is quite enough for a rough estimate of the number of allocations per second during the logging period. This ratio, in addition to the distribution of allocations by chunk size, average allocations per second  and peak allocations values, is of interest to us to assess the possible overhead from memory allocations.
 
