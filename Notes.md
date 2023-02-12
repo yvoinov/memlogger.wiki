@@ -1,8 +1,15 @@
 Please remember that using a logger can slow down the application being profiled.
 
-Also remember that timing is implemented in its simplest form as the ratio of the number of calls to the allocation function divided by the difference between the timestamps of the first and last function calls. This is quite enough for a rough estimate of the number of allocations per second during the logging period. This ratio, in addition to the distribution of allocations by chunk size, is of interest to us to assess the possible overhead from memory allocations.
+> Also remember that counting allocations per second is implemented in its simplest form as the ratio of the number of calls to the allocation function divided by the difference between the timestamps of the first and last function calls. This is quite enough for a rough estimate of the number of allocations per second during the logging period. This ratio, in addition to the distribution of allocations by chunk size, average allocations per second  and peak allocations values, is of interest to us to assess the possible overhead from memory allocations.
+
+> To assess the nature of the distribution of allocations over time, the ratio of the average number of allocations and peak values, as well as the profiling time of the application, is used. If the average number of allocations is numerically close to the peak, allocations are performed relatively evenly over the profiling period. If the average value is much less than the peak value, the bulk of allocations occurs at the startup of the application and at the beginning of its operation.
+
+> Please remember that this is true for relatively short profiling periods. With long-term measurements, the average values, as a rule, decrease significantly. It is recommended that the profiling period be consistent with the application's main work cycles.
 
 Note: inner malloc calls (inside realloc/calloc/dlsym/fprintf etc.) will not logged, so they will not count.
+
+
+***
 
 To make logger library statically linked with libstdc++, do the follows:
 
