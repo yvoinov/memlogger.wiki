@@ -1,3 +1,22 @@
+To build memlogger in dual ABI environments (32/64 bit) use the following commands:
+```
+# 64 bit (GCC, most platforms)
+./configure 'CXXFLAGS=-m64' --libdir=/usr/local/lib/64
+
+make clean && make && make install-strip
+
+# 32 bit
+./configure 'CXXFLAGS=-m32' --libdir=/usr/local/lib
+
+make clean && make && make install-strip
+```
+It may also be necessary to create symlinks in system/trusted library directories for simplified preloading without the full absolute path and auto-selecting the appropriate bit on preloading as follows:
+```
+export LD_PRELOAD=libmemlogger.so
+```
+
+***
+
 Note that using a logger can noticeably slow down the profiled application.
 
 > Also remember that counting allocations per second is implemented in its simplest form as the ratio of the number of calls to the allocation function divided by the difference between the timestamps of the first and last function calls. This is quite enough for a rough estimate of the number of allocations per second during the logging period. This ratio, in addition to the distribution of allocations by chunk size, average allocations per second  and peak allocations values, is of interest to us to assess the possible overhead from memory allocations.
