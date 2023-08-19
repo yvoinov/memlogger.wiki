@@ -1,5 +1,5 @@
 * [Notes](https://github.com/yvoinov/memlogger/wiki/Notes)
+* [Platform and OS compatibility](https://github.com/yvoinov/memlogger/wiki/Platform-and-OS-compatibility)
 * [Runtime compatibility](https://github.com/yvoinov/memlogger/wiki/Runtime-compatibility)
 * [Service profiling](https://github.com/yvoinov/memlogger/wiki/Service-profiling)
 * [Troubleshooting](https://github.com/yvoinov/memlogger/wiki/Troubleshooting)
-* [Platform and OS compatibility](https://github.com/yvoinov/memlogger/wiki/Platform-and-OS-compatibility)
