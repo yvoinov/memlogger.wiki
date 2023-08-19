@@ -13,4 +13,4 @@ To fix this, redirect saving the report to a file as shown below and repeat the 
 ```
 export MEMLOGGER_LOG_FILENAME=/tmp/memory.log
 ```
-File stream keep working and will save you report properly.
+The file stream will continue to run and save your report properly on a periodic basis.
