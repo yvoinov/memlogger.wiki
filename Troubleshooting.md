@@ -1,4 +1,4 @@
-* On some platforms/compilers (like CentOS 7, GCC 7 for example) possible occurs error
+* On some platforms/compilers (like CentOS 7, GCC 7 for example; CentOS 8 also has this issue) possible occurs error
 
 ```
 symbol lookup error: ./libmemlogger.so: undefined symbol: pthread_create
