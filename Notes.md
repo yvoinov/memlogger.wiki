@@ -36,7 +36,7 @@ Note: inner malloc calls (inside realloc/calloc/dlsym/fprintf etc.) will not log
 
 ***
 
-To make logger library statically linked with libstdc++, do the follows:
+To make logger library statically linked with libstdc++, do the follows (example):
 
 ```
 cd src
