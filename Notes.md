@@ -15,6 +15,12 @@ It may also be necessary to create symlinks in system/trusted library directorie
 export LD_PRELOAD=libmemlogger.so
 ```
 
+Note: On Linux do not forget execute command as root:
+```
+printf "/usr/local/lib/\n/usr/local/lib/64/\n" > /etc/ld.so.conf.d/memlogger.conf && ldconfig
+```
+On Solaris just add the library paths to the corresponding crle configs.
+
 ***
 
 Note that using a logger can noticeably slow down the profiled application.
