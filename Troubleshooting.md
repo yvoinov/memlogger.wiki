@@ -14,3 +14,13 @@ To fix this, redirect saving the report to a file as shown below and repeat the 
 export MEMLOGGER_LOG_FILENAME=/tmp/memory.log
 ```
 The file stream will continue to run and save your report properly on a periodic basis.
+
+* If you compile a profiler with Clang, you may receive compilation warnings like:
+```
+clang++: warning: argument unused during compilation: '-pthread' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-stdlib=libc++' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-pthread' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-stdlib=libc++' [-Wunused-command-line-argument]
+clang++: warning: argument unused during compilation: '-pthread' [-Wunused-command-line-argument]
+```
+You can safely ignore them.
