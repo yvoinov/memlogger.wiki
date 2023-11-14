@@ -8,4 +8,4 @@ This library was tested and should works on following platforms:
 
 Not works (yet):
 
-* OpenBSD 7.3
+* OpenBSD 7.3/7.4
