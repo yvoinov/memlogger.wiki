@@ -9,3 +9,5 @@ This library was tested and should works on following platforms:
 Not works (yet):
 
 * OpenBSD 7.x
+
+**Important note:** On Linux kernels lower than 6.x, there is an issue in the libC that does not allow interposition of calloc() due to global ABI cxa_guard_acquire call deadlock. For these versions, calloc() interposition is not performed; underlying malloc allocations are registered as malloc() calls.
