@@ -1,4 +1,4 @@
-To build memlogger in dual ABI environments (32/64 bit) use the following commands:
+* To build memlogger in dual ABI environments (32/64 bit) use the following commands:
 ```
 # 64 bit (GCC, most platforms)
 ./configure 'CXXFLAGS=-m64' --libdir=/usr/local/lib/64
@@ -19,7 +19,7 @@ Note: On Linux do not forget execute command as root:
 ```
 printf "/usr/local/lib/\n/usr/local/lib/64/\n" > /etc/ld.so.conf.d/memlogger.conf && ldconfig
 ```
-On Solaris just add the library paths to the corresponding crle configs.
+On Solaris just add the library paths to the corresponding **crle** configs.
 
 ***
 
@@ -36,7 +36,7 @@ Note: inner malloc calls (inside realloc/calloc/dlsym/fprintf etc.) will not log
 
 ***
 
-To make logger library statically linked with libstdc++, do the follows (example):
+* To make logger library statically linked with libstdc++, do the follows (example):
 
 ```
 cd src
