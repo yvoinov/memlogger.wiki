@@ -22,7 +22,7 @@ printf "/usr/local/lib/\n/usr/local/lib/64/\n" > /etc/ld.so.conf.d/memlogger.con
 On Solaris just add the library paths to the corresponding **crle** configs.
 
 ***
-* Note: inner malloc calls (inside realloc/calloc/dlsym/fprintf etc.) will not logged, so they will not count. Also note that using a logger can noticeably slow down the profiled application.
+* **Note**: inner malloc calls (inside realloc/calloc/dlsym/fprintf etc.) will not logged, so they will not count. Also note that using a logger can noticeably slow down the profiled application.
 
 > Remember that counting allocations per second is implemented in its simplest form as the ratio of the number of calls to the allocation function divided by the difference between the timestamps of the first and last function calls. This is quite enough for a rough estimate of the number of allocations per second during the logging period. This ratio, in addition to the distribution of allocations by chunk size, average allocations per second  and peak allocations values, is of interest to us to assess the possible overhead from memory allocations.
 
