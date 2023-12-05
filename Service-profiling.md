@@ -28,7 +28,7 @@ Running service will looks like that:
 On Solaris SMF you can use following commands to set FMRI environment (example):
 ```sh
 svccfg -s serviceFMRI setenv MEMLOGGER_LOG_FILENAME /tmp/memory.log
-svccfg -s serviceFMRI setenv LD_PRELOAD_64 /usr/local/lib/libmemlogger.so
+svccfg -s serviceFMRI setenv LD_PRELOAD_64 /usr/local/lib/64/libmemlogger.so
 svcadm refresh serviceFMRI
 svcadm restart serviceFMRI
 ```
