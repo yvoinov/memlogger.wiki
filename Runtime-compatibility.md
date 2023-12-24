@@ -16,3 +16,4 @@ Thats all, now it will be preloaded first (example):
 /lib/amd64/libc.so.1
 ...
 ```
+**Note:** Preloading the memlogger together with a custom allocator can lead to the crash of the profiled program if the terminal session is interrupted.
