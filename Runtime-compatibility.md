@@ -11,7 +11,7 @@ Thats all, now it will be preloaded first (example):
 ```
 # pldd `pgrep prstat`
 7849:   prstat
-/usr/local/lib/libmemlogger.so.2.0.7
+/usr/local/lib/libmemlogger.so.2.1.0
 /usr/local/lib/libjemalloc.so.0.3.5
 /lib/amd64/libc.so.1
 ...
