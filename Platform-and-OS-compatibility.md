@@ -38,4 +38,4 @@ SPARC64 gcc 12.2.0+\
 SPARC gcc 12.2.0+\
 SPARC LEON gcc 12.2.0+\
 VAX gcc NetBSDELF 10.4.0+\
-z86-65 Zapcc 190308
+z86-64 Zapcc 190308
