@@ -4,7 +4,7 @@ This library was tested and should works on following platforms:
 * Solaris 11
 * OpenSolaris
 * All Linuxes with kernels 5.x/6.x
-* FreeBSD 13.x
+* FreeBSD 13.x/14.x
 
 Not works (yet):
 
