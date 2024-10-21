@@ -8,6 +8,8 @@ When profiling a service, it is recommended to save the profiler log to a file. 
 
 **Note**: Make sure that the bitness of the profiler matches the bitness of the service. Please check that you are using the correct preload variable.
 
+**Note**: When running profiled services from root with dropped privileges, it is possible that statistics are not written to the log. In this case, it is recommended to create a file with the necessary write rights and set it in the MEMLOGGER_LOG_FILENAME variable.
+
 ### Linux systemd
 For Linux systemd units, you can use best practice, as shown [here](https://serverfault.com/questions/413397/how-to-set-environment-variable-in-systemd-service).
 
