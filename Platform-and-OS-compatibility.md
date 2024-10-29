@@ -37,5 +37,22 @@ RISC-V rv64gc clang 9.0.0+\
 SPARC64 gcc 12.2.0+\
 SPARC gcc 12.2.0+\
 SPARC LEON gcc 12.2.0+\
-VAX gcc NetBSDELF 10.4.0+\
+VAX gcc NetBSD ELF 10.4.0+\
 z86-64 Zapcc 190308
+
+**Note:** To build with Oracle Developer Studio, use following configuration options:
+```sh
+export CXX=`which CC`
+
+# x86_64
+./configure 'CXXFLAGS=-m64 -L/opt/developerstudio12.6/lib/compilers/amd64 -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib/amd64 -lstdc++ -lgcc_s -lCrunG3' --libdir=/usr/local/lib/64
+
+# x86_32
+./configure 'CXXFLAGS=-m32 -L/opt/developerstudio12.6/lib/compilers -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib -lstdc++ -lgcc_s -lCrunG3' --libdir=/usr/local/lib
+
+# SPARC 64
+./configure 'CXXFLAGS=-m64 -L/opt/developerstudio12.6/lib/compilers/sparcv9 -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib/sparcv9 -L/opt/developerstudio12.6/lib/compilers/atomic/sparcv9 -lstdc++ -lgcc_s -lCrunG3 -latomic' --libdir=/usr/local/lib/64
+
+# SPARC 32
+./configure 'CXXFLAGS=-m32 -L/opt/developerstudio12.6/lib/compilers -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib -L/opt/developerstudio12.6/lib/compilers/atomic -lstdc++ -lgcc_s -lCrunG3 -latomic' --libdir=/usr/local/lib
+```
