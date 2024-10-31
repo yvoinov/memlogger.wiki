@@ -15,7 +15,6 @@ Not works (yet):
 
 Compatible compilers:
 
-Oracle Developer Studio (SunStudio) 12.5+\
 x86-64 gcc 5.1+\
 x86-64 clang 3.7+\
 x86-64 icc 18.0.0+\
@@ -40,19 +39,4 @@ SPARC LEON gcc 12.2.0+\
 VAX gcc NetBSD ELF 10.4.0+\
 z86-64 Zapcc 190308
 
-**Note:** To build with Oracle Developer Studio, use following configuration options:
-```sh
-export CXX=`which CC`
-
-# x86_64
-./configure 'CXXFLAGS=-m64 -L/opt/developerstudio12.6/lib/compilers/amd64 -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib/amd64 -lstdc++ -lgcc_s -lCrunG3' --libdir=/usr/local/lib/64
-
-# x86_32
-./configure 'CXXFLAGS=-m32 -L/opt/developerstudio12.6/lib/compilers -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib -lstdc++ -lgcc_s -lCrunG3' --libdir=/usr/local/lib
-
-# SPARC 64
-./configure 'CXXFLAGS=-m64 -L/opt/developerstudio12.6/lib/compilers/sparcv9 -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib/sparcv9 -L/opt/developerstudio12.6/lib/compilers/atomic/sparcv9 -lstdc++ -lgcc_s -lCrunG3 -latomic' --libdir=/usr/local/lib/64
-
-# SPARC 32
-./configure 'CXXFLAGS=-m32 -L/opt/developerstudio12.6/lib/compilers -L/opt/developerstudio12.6/lib/compilers/CC-gcc/lib -L/opt/developerstudio12.6/lib/compilers/atomic -lstdc++ -lgcc_s -lCrunG3 -latomic' --libdir=/usr/local/lib
-```
+**Note:** Oracle Developer Studio (SunStudio) 12.5+ is incompatible due to compiler backend issues.
