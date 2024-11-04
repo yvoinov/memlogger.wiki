@@ -14,4 +14,4 @@ CXXFLAGS="-m64" cmake -G "Unix Makefiles" -DCMAKE_INSTALL_LIBDIR=/usr/local/lib/
 make
 make install
 ```
-To build with another or specific compiler, define the environment variable СХХ before cmake.
+To build with another or specific compiler, define the environment variable СХХ before cmake. Release builds is enabled by default.
