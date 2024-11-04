@@ -1,6 +1,6 @@
 Examples:
 ```sh
-# 32 bit (GCC, Clang) multilib
+# 32 bit (GCC, Clang) or multilib
 mkdir build
 cd build
 CXXFLAGS="-m32" cmake -G "Unix Makefiles" -DCMAKE_INSTALL_LIBDIR=/usr/local/lib ..
