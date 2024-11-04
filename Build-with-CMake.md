@@ -1,8 +1,9 @@
+Examples:
 ```sh
-# 32 bit (GCC, Clang)
+# 32 bit (GCC, Clang) multilib
 mkdir build
 cd build
-cmake -G "Unix Makefiles" ..
+CXXFLAGS="-m32" cmake -G "Unix Makefiles" -DCMAKE_INSTALL_LIBDIR=/usr/local/lib ..
 make
 make install
 
@@ -13,5 +14,4 @@ CXXFLAGS="-m64" cmake -G "Unix Makefiles" -DCMAKE_INSTALL_LIBDIR=/usr/local/lib/
 make
 make install
 ```
-
 To build with another or specific compiler, define the environment variable СХХ before cmake.
