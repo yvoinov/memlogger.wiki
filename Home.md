@@ -1,4 +1,5 @@
 * [Notes](https://github.com/yvoinov/memlogger/wiki/Notes)
+* [Build with CMake](https://github.com/yvoinov/memlogger/wiki/Build-with-CMake)
 * [Platform and OS compatibility](https://github.com/yvoinov/memlogger/wiki/Platform-and-OS-compatibility)
 * [Runtime compatibility](https://github.com/yvoinov/memlogger/wiki/Runtime-compatibility)
 * [Service profiling](https://github.com/yvoinov/memlogger/wiki/Service-profiling)
