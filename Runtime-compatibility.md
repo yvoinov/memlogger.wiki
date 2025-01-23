@@ -18,4 +18,4 @@ Thats all, now it will be preloaded first (example):
 ```
 **Note 1:** Preloading the memlogger together with a non-default allocator can lead to the crash of the profiled program when terminal session is interrupted. If the application being profiled crashes in this situation, use a memlogger with a system default allocator.
 
-**Note 2:** If the platform does not support malloc_usable_size(), free() logging will not be performed. However, if a third-party allocator has a malloc_usable_size() function, it is detected at runtime. In such a situation, free() calls will be logged.
+**Note 2:** If the platform does not support malloc_usable_size(), free() logging will not be performed. However, if a third-party allocator has a malloc_usable_size() function, it is detected at runtime. In such a situation, free() calls will be logged. Keep in mind, If neither the platform nor the third-party allocator has the malloc_usable_size() function, the statistics will show the message 'No free calls found', meaning that no free() calls were logged. 
