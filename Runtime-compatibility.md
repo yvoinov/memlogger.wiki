@@ -16,4 +16,6 @@ Thats all, now it will be preloaded first (example):
 /lib/amd64/libc.so.1
 ...
 ```
-**Note:** Preloading the memlogger together with a custom allocator can lead to the crash of the profiled program when terminal session is interrupted. If the application being profiled crashes in this situation, use a memlogger with a system allocator.
+**Note 1:** Preloading the memlogger together with a non-default allocator can lead to the crash of the profiled program when terminal session is interrupted. If the application being profiled crashes in this situation, use a memlogger with a system default allocator.
+
+**Note 2:** If the platform does not support malloc_usable_size(), free() logging will not be performed. However, if a third-party allocator has a malloc_usable_size() function, it is detected at runtime. In such a situation, free() calls will be logged.
