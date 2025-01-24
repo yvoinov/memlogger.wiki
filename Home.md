@@ -1,4 +1,4 @@
-* [For what?](https://github.com/yvoinov/memlogger/wiki/For-what%3F)
+* [For what?](https://github.com/yvoinov/memlogger/wiki/For-what)
 * [Notes](https://github.com/yvoinov/memlogger/wiki/Notes)
 * [Build with CMake](https://github.com/yvoinov/memlogger/wiki/Build-with-CMake)
 * [Platform and OS compatibility](https://github.com/yvoinov/memlogger/wiki/Platform-and-OS-compatibility)
