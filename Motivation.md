@@ -1,3 +1,5 @@
+## For what?
+
 Why do we need this project at all? When we have SystemTap, dtrace. And anyway, why do we need allocation statistics?
 
 The goal of the project was to develop a maximally cross-platform tool that allows obtaining very specific statistics of allocations with very specific goals. As it turned out, platform-specific tools either do not allow obtaining these statistics easily, or do not allow obtaining them at all.
