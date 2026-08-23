@@ -2,7 +2,7 @@ When `MEMLOGGER_LOG_FILENAME` is set, memlogger starts a dedicated reporting thr
 
 The file is therefore a periodically refreshed snapshot, not an append-only log.
 
-## Viewing the report in real time
+### Viewing the report in real time
 
 `tail -f` is not suitable for this file. It follows the current file position and is intended primarily for append-only logs. Since memlogger periodically rewrites the report, `tail -f` may lose its position when the file is truncated and rewritten.
 
@@ -45,7 +45,7 @@ Then run it with the report filename:
 memwatch /tmp/memory.log
 ```
 
-## Why the profiler uses a snapshot
+### Why the profiler uses a snapshot
 
 The profiler does not write every allocation event to the report file. Allocation activity is aggregated in memory using fixed-size statistical structures. The reporting thread periodically generates a report from the current counters and writes that report to the configured file.
 
