@@ -4,4 +4,5 @@
 * [Platform and OS compatibility](https://github.com/yvoinov/memlogger/wiki/Platform-and-OS-compatibility)
 * [Runtime compatibility](https://github.com/yvoinov/memlogger/wiki/Runtime-compatibility)
 * [Service profiling](https://github.com/yvoinov/memlogger/wiki/Service-profiling)
+* [Live Monitoring](https://github.com/yvoinov/memlogger/wiki/Live-Monitoring)
 * [Troubleshooting](https://github.com/yvoinov/memlogger/wiki/Troubleshooting)
