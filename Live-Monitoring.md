@@ -1,4 +1,4 @@
-When `MEMLOGGER_LOG_FILENAME` is set, memlogger starts a dedicated reporting thread. The thread periodically generates the current allocation report and rewrites the specified file with the latest snapshot.
+memlogger starts a dedicated background thread that periodically updates peak allocation statistics. When `MEMLOGGER_LOG_FILENAME` is set, the thread also rewrites the specified file with the latest allocation report after each update.
 
 The file is therefore a periodically refreshed snapshot, not an append-only log.
 
