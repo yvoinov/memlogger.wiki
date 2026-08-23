@@ -53,4 +53,4 @@ The profiler does not write every allocation event to the report file. Allocatio
 
 This keeps the normal profiling path independent of file I/O and avoids turning the report into an event log that would require subsequent parsing and aggregation.
 
-The report file is intended to provide a convenient current view of the profiler state. For real-time monitoring, use `memlogger-watch` rather than `tail -f`.
+The report file is intended to provide a convenient current view of the profiler state. For real-time monitoring, use `memlogger-watch` or `memwatch` rather than `tail -f`.
